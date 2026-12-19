@@ -1,7 +1,7 @@
 name: Verify SMS Bridge
 on:
   push:
-    branches: [main]
+    branches: [main, feature/android-server-0.6.0]
   workflow_dispatch:
 permissions:
   contents: read
